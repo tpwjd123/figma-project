@@ -1,0 +1,22 @@
+.box {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 200px;
+    background-color: pink;
+    animation: move 2s infinite alternate ease;
+    animation-play-state: running;
+}
+
+.box:hover {
+    animation-play-state: paused;
+}
+
+@keyframes move {
+    from {}
+
+    to {
+        transform: translateX(500px);
+
+    }
+}

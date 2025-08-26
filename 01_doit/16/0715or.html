@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>조건문</title>
+</head>
+<body>
+  <script>
+    //  Do it! OR 연산자를 사용해 조건 체크하기 
+let num1 = parseInt(prompt('50미만의 숫자를 입력'))
+let num2 = parseInt(prompt('50미만의 숫자를 입력'))
+let check1 = num1 < 50; /* 50미만시 t */
+let check2 = num2 < 50; /* 50미만시 t */
+
+if (num1 < 50 || num2 <50)
+alert('두 숫자 중 최소 하나는 50미만이군요')
+else
+alert('두 숫자 모두 50초과이군요')
+</script>
+</body>
+</html>

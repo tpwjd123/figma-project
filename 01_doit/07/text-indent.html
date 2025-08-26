@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>text-indent 0604</title>
+    <style>
+        p{
+            padding: 10px 50px;
+            background-color: aqua;
+        }
+        /* 첫번째 문장 안쪽 들여쓰기 */
+        /* 부모 블럭에 선언하면->자식 인라인에 적용됨 */
+        .paper{
+            text-indent: 15px;
+        }
+        /* 인라인은 글자처럼 취급한다 보면됨 */
+        /* 배경색을 넣어봤을때 블럭(문단)/ 인라인(컨텐츠만) 알수있음 */
+        span{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <p> 
+        최저임금 인상이 을과 을의 전쟁으로 이어지고 있다.양대 노총은 자영업자 보호대책 마련을 건의했다. 임대료 상한제와 카드수수료, 가맹수수료가 문제가 되고 있는 가운데 최저임금만으로는 자영업자 문제도 임금노동자 문제도 완전히 해결할 수 없다는 목소리가 높아지고 있다.
+    </p>
+    <p class="paper"> 
+        <span>최저임금 인상이 을과 을의 전쟁으로 이어지고 있다.양대 노총은 자영업자 보호대책 마련을 건의했다. 임대료 상한제와 카드수수료, 가맹수수료가 문제가 되고 있는 가운데 최저임금만으로는 자영업자 문제도 임금노동자 문제도 완전히 해결할 수 없다는 목소리가 높아지고 있다.</span>
+    </p>
+    <img src="text-indent.jpg" alt="임금인상">
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            animation: clip 5s infinite alternate;
+            clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+        }
+
+        @keyframes clip {
+            0% {
+                clip-path: polygon(40% 23%, 73% 34%, 100% 75%, 75% 75%, 65% 100%, 50% 75%, 0 74%);
+            }
+
+            100% {
+                clip-path: polygon(0% 0%, 100% 0, 100% 75%, 75% 75%, 65% 100%, 50% 75%, 0 74%);
+            }
+        }
+
+        .shape {
+            width: 800px;
+            height: 800px;
+            background-color: orange;
+            animation: clip1 5s infinite alternate;
+        }
+
+        @keyframes clip1 {
+            0% {
+                clip-path: path("M193 139.5C172.6 215.5 113.167 123.167 86 67.5H70C41.3334 67.5 -11.9 87.1 4.50002 165.5C25 263.5 118.5 228 30.5 381.5C-57.5 535 258 165.5 193 298C141 404 171.333 452.167 193 463C218.667 460.667 270 431.8 270 335C270 214 337.5 374.5 491 432.5C644.5 474 493 323.5 402.5 286C312 248.5 507 232.5 507 165.5C477.5 156.833 402.3 144.7 337.5 165.5C256.5 191.5 307 25.5 270 5C233 -15.5 218.5 44.5 193 139.5Z");
+            }
+
+            100% {
+                clip-path: path("M192 200.5C219.167 256.167 130.1 104.5 150.5 28.5C176 -66.5 339 117.5 376 138C413 158.5 516 194 597 168C661.8 147.2 583.5 289.833 613 298.5C613 365.5 418 381.5 508.5 419C599 456.5 785 751.5 631.5 710C478 652 359.5 589 359.5 710C359.5 806.8 324.667 593.667 299 596C277.333 585.167 307.5 672 359.5 566C424.5 433.5 -76.9999 835.5 11.0001 682C99.0001 528.5 31.5001 440.5 11.0001 342.5C-5.3999 264.1 147.333 200.5 176 200.5H192Z");
+            }
+        }
+
+        .box{
+            background: coral;
+            width: 200px;
+            height: 200px;
+            clip-path: circle(75%);
+            transition: clip-path 1s;
+        }
+
+        .box:hover{
+            clip-path: circle(25%);
+        }
+    </style>
+</head>
+
+<body>
+    <img src="https://placedog.net/500" alt="">
+    <div class="shape"></div>
+    <div class="box"></div>
+</body>
+
+</html>

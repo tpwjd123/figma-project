@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 자식요소 중 n번째(즉, 전체 자식요소중에서서) */
+        /* p:nth-child(5) -> 부모 p를 써도 되고 안써도 동일. 개발자가 가독성위해 쓰는것 */
+        /* .box>p:nth-child(5) */
+        :nth-child(5) {
+            color: red;
+        }
+
+        /* 특정 요소 중에 n번째(태그기준으로 선택할때 사용) */
+        /* .box>span:nth-of-type(1) */
+        span:nth-of-type(1){
+            color: yellow;
+            background-color: black;
+            opacity: 0;
+        }
+        /* p옆에오는 span */
+        /* ~쓰면 전부다 */
+        .box>p:nth-child(1):hover+span {
+           opacity: 1;
+        }
+        span:nth-of-type(2){
+            color: pink;
+            background-color: navy;
+        }
+        
+        p:nth-of-type(2):hover+span{
+            background-color: red;
+            color: yellow;
+        }
+        p:nth-of-type(2):hover+span::before{
+            content: '와우';
+        }
+         /* .box>p:nth-child(3):hover+span::before{
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 3px;
+            background-color: yellowgreen;
+         } */
+
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <p>1-p1</p>
+        <span>2-span1</span>
+        <p>3-p2</p>
+        <span>4-span2</span>
+        <p>5-p3</p>
+    </div>
+</body>
+
+</html>

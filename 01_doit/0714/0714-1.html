@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 문제1 사용자로부터 국어점수를 입력받아 x에 할당
+        const x = Number(prompt('국어점수를 입력하세요'));
+        console.log(typeof x);          /* string */
+
+        // 문제 2사용자로부터 수학점수를 입력받아 y에 할당
+        const y = Number(prompt('수학점수를 입력하세요'));
+        
+        //   문제3 변수Z에 사용자의 영어점수를 입력받아 총점과 평균계산
+        const z = Number(prompt('영어점수를 입력하세요'));
+
+        const add = x + y + z;
+        document.write(`국어점수: ${x}, 수학점수 ${y}, 영어점수 ${z}, 총점: ${add}, 평균점수:${add / 2}`);
+
+        // prompt함수는 문자형타입임을 알수있음 따라서 자료형을 숫자형으로 바꿔줘야함
+
+
+
+
+
+        // // 변수 x를 75값으로 초기화/ 변수 y를 87값으로 초기화
+        // const x = 75;
+        // const y = 87;
+        // const add = x + y;    /* 총점 */
+        // document.write(`국어점수: ${ x }, 수학점수: ${ y }, 총점: ${ add }, 평균점수: ${ add / 2}`)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8">
+	<title>웹 폼</title>
+</head>
+
+<body>
+	<form>
+		<!-- Do it! 폼 안에 자바스크립트 실행 버튼 삽입하기 
+	 onclick 따옴표 안이 자바스크립트 작성 공간
+	 (참고로 구버전)
+	  윈도우가 가지고있는 오픈이라는 함수를 호출
+	 큰따옴표랑 작은따옴표로 포함관계를 구분해서 읽음 순서는 상관없음 -->
+
+		<input type="button" value="공지창열기" onclick="window.open('notice.html','_blank','width=300,height=400')">
+
+		<a href="notice.html" target="_blank"> <input type="button" value="html버튼-공지창열기"></a>
+	</form>
+</body>
+
+</html>

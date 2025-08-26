@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    height: 200vh;
+    background: #acd1d2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrap {
+    position: relative;
+    width: 70%;
+    height: 80%;
+
+    [class*='box'] {
+        height: calc(100% / 3);
+    }
+}
+
+.box1 {
+    background: #e8edf3;
+    cursor: none;
+}
+
+.box2 {
+    background: #e9baba;
+}
+
+.box3 {
+    background: #447cc0;
+}
+
+[class*='cursor'] {
+    position: fixed;
+    z-index: 5;
+    width: 32px;
+    height: 32px;
+    background-color: white;
+    background-color: black;
+    left: 0;
+    top: 0;
+    border-radius: 50%;
+}
+
+.cursor1{
+    display: none;
+    transition: all 0.3s;
+}
+.cursor1.sty1{
+    display: block;
+    background-color: rgba(255, 165, 0, 0.4);
+    border: orange 2px;
+    cursor: none;
+}
+
+.cursor2{
+    display: none;
+    background: url(../images/kity.png) no-repeat center center;
+    width: 50px;
+    height: 50px;
+}
+
+.cursor2.sty2{
+    display: block;
+}

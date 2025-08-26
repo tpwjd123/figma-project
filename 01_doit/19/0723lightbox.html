@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>라이트박스</title>
+  <link rel="stylesheet" href="css/lightbox.css">
+</head>
+
+<body>
+  <div class="row">
+    <ul>
+      <li><img src="images/tree-1-thumb.jpg" data-src="images/tree-1.jpg" class="pic"></li>
+      <li><img src="images/tree-2-thumb.jpg" data-src="images/tree-2.jpg" class="pic"></li>
+      <li><img src="images/tree-3-thumb.jpg" data-src="images/tree-3.jpg" class="pic"></li>
+      <li><img src="images/tree-4-thumb.jpg" data-src="images/tree-4.jpg" class="pic"></li>
+      <li><img src="images/tree-5-thumb.jpg" data-src="images/tree-5.jpg" class="pic"></li>
+      <li><img src="images/tree-6-thumb.jpg" data-src="images/tree-6.jpg" class="pic"></li>
+    </ul>
+  </div>
+  <div id="lightbox">
+    <img src="images/tree-1.jpg" alt="" id="lightboxImage">
+  </div>
+  <script>
+    const pics = document.querySelectorAll('.pic');
+    const lightbox = document.querySelector('#lightbox');
+    const lightboxImg = lightbox.querySelector('#lightboxImage');
+    pics.forEach((el) => {
+      el.addEventListener('click', showLightbox)
+    })
+    function showLightbox() {
+      // let bigLocation = this.data-src;  "-는 연산자라 단독으로 쓸수없음"
+      // bigLocation 변수에 클릭한 요소의 data-src 속성값을 할당
+      let bigLocation = this.getAttribute('data-src');
+      // 콘솔 로그에 변수 bigLocation의 값을 출력
+      console.log(bigLocation);
+      // 변수 lightboxImg의 src속성을 bigLocation로 변경
+      lightboxImg.src = bigLocation;
+      // 변수 lightbox의 css display속성을 block로 변경(화면에 표시됨)
+      lightbox.style.display = 'block';
+    }
+    lightbox.onclick= ()=>{
+      lightbox.style.display = 'none';
+    }
+  </script>
+</body>
+
+</html>

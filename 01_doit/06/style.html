@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스타일시트를 html에 적용하는 3가지 방법</title>
+    <!-- 1번방법(internal내부스타일시트): head요소에 style 요소로 삽입 -->
+    <style>
+        /* css 문서자리(내부스타일시트) */
+        /* 선택자{속성: 값; 속성2: 값2;...} 속성과 값을 ;으로 연결해서 이어 쓸 수 있음 */
+        /* 선택자는 태그는 모두 선택가능, */
+        body{background-color: rgba(218, 254, 255, 0.826);
+        }
+        h1{color: rgb(55, 108, 252);
+        text-align: center;}
+        
+    </style>
+    <!-- 3번방법(link외부스타일시트): link태그로 연결 -->
+     <link rel="stylesheet" href="css.css">
+    
+</head>
+
+<body>
+    <h1>Title1</h1>
+    <!-- 2번방법(인라인스타일시트): 태그에 style속성으로 작성 -->
+    <h2 style="color: blueviolet;">Title2</h2>
+    <h3>Title3</h3>
+    <p style="background-color: rgb(247, 250, 210);">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Exercitationem fuga quidem voluptate accusamus sint possimus similique quae, error, tenetur laborum, nobis maiores omnis laudantium et voluptatibus numquam expedita! Deserunt, et!</p>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+@charset 'utf-8';
+
+body {
+    background: var(--gn10);
+}
+
+.wrap {
+    width: min(1000px, 100%);
+    /* 주어진 두개의 인수 중 작은 쪽을 적용, 최대값 지정 */
+    /* 브라우저 너비가 1240px일때 .wrap의 너비는 1000px */
+    /* 브라우저의 너비가 900px일대 .wrap의 너비는 900px */
+    margin: 0 auto;
+    background: var(--gn60);
+    min-height: 900px;
+}
+
+.df {
+    display: grid;
+    grid-template-areas:
+        's h h h'
+        's c c c'  
+        's f f f'
+    ;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; 아래랑 같은 표현*/
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, minmax(300px, auto));
+}
+
+/* 반응형 */
+
+.side {
+    grid-area: s;
+}
+
+header {
+    background-color: var(--gn20);
+    grid-area: h;
+}
+
+.contents {
+    background: var(--gn30);
+    grid-area: c;
+
+}
+
+footer {
+    background: var(--gn50);
+    grid-area: f;
+
+}

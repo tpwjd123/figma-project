@@ -1,0 +1,31 @@
+.wrap {
+    background-color: #f0f0f0;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    position: relative;
+}
+
+.box {
+    width: 50px;
+    height: 50px;
+    border: 1px solid pink;
+    box-shadow: 0 0 15px -5px rgba(0, 0, 0, .4);
+    background-color: rgb(159, 99, 216);
+    animation: rotate 2s linear backwards, scale 2s 2s linear forwards;
+}
+
+@keyframes rotate {
+    to {
+        background-color: rgb(59, 5, 255);
+        transform: translate(100px, 100px) rotate(360deg);
+    }
+    /* from{} */
+}
+@keyframes scale {
+    to {
+        background-color: rgb(233, 252, 124);
+        transform: scale(1.5);
+    }
+    /* from{} */
+}

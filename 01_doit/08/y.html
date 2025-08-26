@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Float 부모 감싸지 못하는 현상</title>
+    <style>
+        .wrap {
+            width: 500px;
+            margin: 0 auto;
+        }
+        header {
+            background: red;
+        }
+        main {
+            background: blue;
+            /* padding: 10px; */
+        }
+        footer {
+            background: green;
+        }
+        .m {
+            float: left;
+            width: 150px;
+            height: 100px;
+            margin: 5px;
+        }
+        nav { background: rgb(55, 248, 17); }
+        section { background: magenta; }
+        aside { background: lightblue; }
+        .s::after{
+            content: " ";
+            clear: both;
+            display: block;
+        }
+        div::after{
+            content: "🐻 ";
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>header</header>
+        <main class="s">
+            <nav class="m">nav</nav>
+            <section class="m">section</section>
+            <aside class="m">aside</aside>
+        </main>
+        <div>
+            aidaid
+            <span>aa</span>
+            <span>vv</span>
+        </div>
+        <footer>footer</footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+.container {
+    display: flex;
+    width: 100%;
+    height: 150px;
+    flex-direction: row;
+}
+
+/* 주축 기준 시작점 배치 */
+#opt1 {
+    justify-content: flex-start;
+}
+
+/* 주축 기준 끝점 배치 */
+#opt2 {
+    justify-content: flex-end;
+}
+
+/* 주축 기준 중앙 배치 */
+#opt3 {
+    justify-content: center;
+    align-items: center;
+}
+
+/* 시작과 끝점 배치후 중간은 같은 간격배치 */
+/* scss, css의 전처리기 */
+#opt4 {
+    & {
+        justify-content: space-between;
+        align-items: baseline;
+    }
+
+    .box {
+        width: auto;
+
+        &:not(:first-child) {
+            font-size: 25px;
+            font-weight: bold;
+        }
+        &:nth-child(3){
+            font-size: 25px;
+        }
+    }
+}
+
+    #opt5 {
+        /* 중첩영역에 여백값이 더해짐 */
+        justify-content: space-around;
+        /* 중첩영역에 여백값이 더해짐 */
+        justify-content: space-evenly;
+    }

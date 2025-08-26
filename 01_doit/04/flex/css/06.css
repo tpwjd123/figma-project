@@ -1,0 +1,37 @@
+.container{
+    float: left;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-flow: row wrap;
+}
+.box{
+    padding: 0;
+    margin: 0;
+    border: 1px dotted #e9e9e9;
+}
+/* 아이템 박스에 선언 */
+/* 박스가 여러줄일때 교차축 정렬 */
+.opt1{
+    align-content: flex-start;
+    justify-content: center;
+}
+.opt2{
+    align-content: flex-end;
+}
+.opt3{
+    align-content: center;
+}
+.opt4{
+    align-content: space-between;
+}
+/* 중첩영역 더하기 */
+.opt5{
+    align-content: space-around;
+    /* 중첩영역 무시 */
+    align-content: space-evenly;
+}
+.opt6{
+    /* 부모 높이만큼 세로로 늘리기 */
+    align-content: stretch;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display3 0604</title>
+    <style>
+        .box {
+            margin: 10px;
+        }
+
+        .hdd {
+            color: red;
+            display: none;
+        }
+
+        .box:nth-child(1):hover+.box>p>.hdd {
+            /* opacity는 위치 그대로 */
+            opacity: 1;
+            /* display는 공간들여쓰기가 사라짐 */
+            display: inline;
+        }
+
+        .hdd2 {
+            /* color:rgb(255,0,0,0) */
+            /* visibility는 마우스 드래그해도 안나타남 */
+            visibility: hidden;
+            /* visibility: visible; */
+        }
+
+        .box:nth-child(1):hover~.box .hdd {
+            color: rgba(255, 0, 0, 1);
+        }
+
+        .box:nth-child(1):hover {
+            cursor: pointer;
+        }
+
+        .box:nth-child(1):hover+.box+.box>p>.hdd2 {
+            visibility: visible;
+            color: rgba(255, 0, 0, 1)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <p><strong>이름 :</strong>홍길동</p>
+        <p><strong>연락처 :</strong>서울 종로구 세검정 </p>
+    </div>
+    <div class="box">
+        <p><strong class="hdd">이름 :</strong>홍길동</p>
+        <p><strong class="hdd">연락처 :</strong>서울 종로구 세검정 </p>
+    </div>
+    <div class="box">
+        <p><strong class="hdd2">이름 :</strong>홍길동</p>
+        <p><strong class="hdd2">연락처 :</strong>서울 종로구 세검정 </p>
+    </div>
+</body>
+
+</html>

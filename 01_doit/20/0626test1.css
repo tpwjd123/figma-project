@@ -1,0 +1,317 @@
+body {
+    margin: 0;
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #fff;
+}
+.main-bg {
+    width: 1440px;
+    min-height: 1725px;
+    background: #fff;
+    overflow: hidden;
+    position: relative;
+}
+.header {
+    width: 1440px;
+    height: 164px;
+    position: relative;
+}
+.gnb {
+    width: 1440px;
+    height: 40px;
+    background: #D7D8D9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+.gnb ul {
+    display: flex;
+    gap: 40px;
+    margin-left: 164px;
+    list-style: none;
+    padding: 0;
+}
+.gnb ul li {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 40px;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.sns {
+    display: flex;
+    gap: 16px;
+    position: absolute;
+    right: 60px;
+    top: 8px;
+}
+.icon {
+    width: 24px;
+    height: 24px;
+    background: #555;
+    border-radius: 50%;
+    display: inline-block;
+}
+.insta::after, .twitter::after, .facebook::after {
+    content: '';
+    display: block;
+    width: 14px;
+    height: 14px;
+    margin: 5px auto;
+    background: #fff;
+    border-radius: 50%;
+}
+.header-title {
+    position: absolute;
+    left: 500px;
+    top: 82px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+    width: 440px;
+}
+.header-title h1 {
+    width: 369px;
+    text-align: center;
+    color: #BA3632;
+    font-size: 42px;
+    font-weight: 300;
+    text-transform: capitalize;
+    line-height: 42px;
+    margin: 0;
+}
+.header-title p {
+    width: 440px;
+    text-align: center;
+    color: #F2B8A2;
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 20px;
+    margin: 0;
+}
+.skills {
+    width: 1440px;
+    height: 300px;
+    background: #374140;
+    position: relative;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 64px;
+}
+.skill-card {
+    width: 370px;
+    height: 300px;
+    background: #D9D9D9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+.skill-icon {
+    width: 64px;
+    height: 64px;
+    background: #fff;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+.skill-title {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 20px;
+    text-align: center;
+}
+.portfolio {
+    width: 1440px;
+    background: #F4F1F1;
+    position: relative;
+    padding: 50px 0 0 0;
+}
+.portfolio h2 {
+    color: #BA3632;
+    font-size: 42px;
+    font-weight: 300;
+    text-transform: capitalize;
+    line-height: 42px;
+    margin-left: 165px;
+}
+.portfolio-desc {
+    display: flex;
+    gap: 30px;
+    margin-left: 165px;
+    margin-bottom: 20px;
+}
+.portfolio-desc .desc {
+    width: 540px;
+    color: #777;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-transform: capitalize;
+    text-align: justify;
+}
+.portfolio-list {
+    display: flex;
+    gap: 32px;
+    margin-left: 165px;
+    margin-bottom: 30px;
+}
+.portfolio-item {
+    width: 254px;
+    height: 254px;
+    position: relative;
+}
+.portfolio-item img {
+    width: 254px;
+    height: 254px;
+    display: block;
+}
+.portfolio-caption {
+    width: 254px;
+    height: 50px;
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: capitalize;
+    line-height: 24px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 78px;
+}
+.portfolio-nav {
+    display: flex;
+    justify-content: space-between;
+    width: 1110px;
+    margin: 0 auto 20px auto;
+}
+.portfolio-nav .prev,
+.portfolio-nav .next {
+    width: 36px;
+    height: 36px;
+    background: #555;
+    border-radius: 4px;
+    opacity: 0.6;
+    border: none;
+    cursor: pointer;
+}
+.more-portfolio {
+    display: block;
+    margin: 0 auto 40px auto;
+    padding: 20px 64px;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+}
+.footer {
+    width: 1440px;
+    height: 400px;
+    background: #374140;
+    display: flex;
+    gap: 50px;
+    padding: 50px 165px 0 165px;
+    position: relative;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+.footer > div {
+    flex: 1;
+    min-width: 300px;
+}
+.footer h3 {
+    color: #E35765;
+    font-size: 24px;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 31.2px;
+    margin-bottom: 20px;
+}
+.blog ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.blog-title {
+    color: #9D9D9D;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: capitalize;
+    line-height: 14px;
+    display: block;
+}
+.blog-date {
+    color: #9D9D9D;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 12px;
+    display: block;
+}
+.contact address {
+    color: #9D9D9D;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 24px;
+    font-style: normal;
+}
+.subscribe form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.subscribe input[type="text"],
+.subscribe input[type="email"] {
+    width: 350px;
+    height: 40px;
+    padding: 8px 13px;
+    background: #4F5554;
+    color: #fff;
+    border: 1px solid #6D6D6D;
+    outline: none;
+    font-size: 18px;
+    font-family: 'Noto Sans KR', sans-serif;
+    margin-bottom: 0;
+}
+.subscribe button {
+    width: 350px;
+    height: 40px;
+    background: #E35765;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    text-transform: capitalize;
+    border: none;
+    cursor: pointer;
+}
+.copyright {
+    width: 100%;
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 20px;
+    background: #1E2423;
+    padding: 10px 0;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}

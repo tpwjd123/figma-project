@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이 세상의 모든 폼</title>
+</head>
+
+<body>
+    <h1>라디오와 체크박스</h1>
+    <!-- fieldset>legend+p>b -->
+    <form action="#">
+        <fieldset>
+            <legend>주문할 상품선택</legend>
+            <p><b>주문할 상품을 선택하세요</b></p>
+            <!-- ul>li>lable>input -->
+            <ul>
+                <li>
+                    <lable>
+                        <input type="checkbox" value="s_3" name="pro" checked>
+                        선물용 3kg
+                    </lable>
+                </li>
+                <li>
+                    <lable>
+                        <input type="checkbox" value="s_5" name="pro">
+                        선물용 5kg
+                    </lable>
+                </li>
+                <li>
+                    <lable>
+                        <input type="checkbox" value="f_3" name="pro">
+                        가정용 3kg
+                    </lable>
+                </li>
+                <li>
+                    <input type="checkbox" value="f_5" name="pro">
+                    가정용 5kg
+                </li>
+            </ul>
+            <p><b>포장선택</b></p>
+            <ul>
+                <li>
+                    <lable><input type="radio" name="gift" value="yes" checked>선물포장</lable>
+                </li>
+                <li>
+                    <lable><input type="radio" name="gift" value="no">선물포장안함</lable>
+                </li>
+            </ul>
+        </fieldset>
+        <input type="submit">
+        <input type="reset">
+    </form>
+    <hr>
+    <h2>예약문의</h2>
+    <form action="#" method="post">
+        <!-- label은 입력란 제목 -->
+        <!-- placeholder는 임시 안내문 
+             value는 서버에 전송되는 값 -->
+        <p>
+            <label>작성자:
+                <input type="text" name="u_name" placeholder="작성자명을 입력하세요" value="익명" required>
+                <!-- required는 필수입력값/웹브라우저가 자동으로 필수입력으로 인식해서 안내창 띄워줌 입력하지않으면 제출불가-->
+            </label>
+        </p>
+
+        <p>
+            <label>비밀번호:
+                <input name="u_pw" type="password" autofocus>
+            </label>
+            <!-- type속성에 password를 넣으면 정보가 노출되지않게 *로 나옴 -->
+            <!-- autofocus는 중요 입력요소에 자동으로 입력커서가 들어감  -->
+        </p>
+        <p>
+            <!-- ######-####### 
+             일정한 형식에 맞는지 검사해줌
+             정규식을 알아야 함 
+              pattern="\d{6}-\d{7}"
+             정수표현: \d{자릿수} -->
+
+            <lable>주민등록번호:
+                <input name="u_idNum" type="text" pattern="\d{6}-\d{7}">
+            </lable>
+        </p>
+        <!-- name="u_email" 는 유저의 이메일 -->
+        <!-- type속성에 이메일을 넣으면 자동으로 이메일형식 패턴 검사(@)를 해줌 -->
+        <p>
+            <lable>이메일:
+                <input name="u_email" type="email" autocomplete="on">
+            </lable>
+        </p>
+        <p>
+            <!-- lable>input 으로 에밋(자동완성기능)사용하면 for속성을 자동으로 빼줌 -->
+            <lable>연락처:
+                <input name="u_tel" type="tel">
+            </lable>
+            <!-- type속성에 tel을 넣으면 아이폰에서는 넘버패드가 나옴 -->
+        </p>
+        <p>
+            <lable>투숙날짜:
+                <input name="u_date" type="date">
+            </lable>
+        </p>
+        <!-- type속성에 date를 넣으면 캘린더가 나옴 -->
+        <p>
+            <lable>투숙일시:
+                <input type="datetime-local" name="u_datelocal">
+            </lable>
+        </p>
+        <!-- type속성에 datetime-local넣으면 캘린더와 시간표가 나옴 -->
+        <p>
+            <lable>년월:
+                <input type="month" name="u_month">
+            </lable>
+        </p>
+        <!-- month는 보통 항공사, 티켓예매하는 사이트에서 사용 -->
+        <p>
+            <lable>주간:
+                <input type="week" name="u_week">
+            </lable>
+        </p>
+        <p>
+            <lable>시간:
+                <input type="time" name="u_time">
+            </lable>
+        </p>
+        <p>
+            <lable>color:
+                <input type="color" name="u_color">
+            </lable>
+        </p>
+        <p>
+            <lable>수량:
+                <input type="number" name="u_number" min="0" max="5">
+            </lable>
+        </p>
+        <!-- min은 최소값을 설정 max는 최대값을 설정 -->
+        <p>
+            <lable>search:
+                <input type="search" name="u_search">
+            </lable>
+        </p>
+        <!-- search는 자동으로 지우기(x) 생성 -->
+        <p>
+            <lable>url:
+                <input type="url" name="u_url">
+            </lable>
+        </p>
+        <p>
+            <lable>평점<input type="range" name="u_range" min="1" max="5" step="1"></lable>
+        </p>
+        <!-- 단계를 지정해서 최소와 최대값을 선택할수있음 -->
+        <p>
+            <lable>사진: <input type="file" name="u_pic"></lable>
+        </p>
+        <!-- 타입속성에 파일을 입력하면 1개의 파일을 첨부할수있는 버튼이 생김 -->
+        <p>
+            <lable>갤러리: <input type="file" name="u_gallery" multiple></lable>
+        </p>
+        <!-- multiple속성은 여러개의 파일을 첨부할 수 있음 -->
+        <h3>시리얼 번호</h3>
+        <ul>
+            <li>
+                <label for="u_serial">시리얼번호:</label>
+                <input type="text" name="u_serial" id="u_serial" placeholder="시리얼 번호를 입력하세요">
+                <input type="button" value="이전">
+                <!-- type속성의 button은 빈 버튼을 만들어주는 속성(옛날버전) -->
+                <!-- 여는 태그만 있는 태그들은 웹 브라우저가 범위를 잘 읽지못해서 오류가 생기는 경우가 많았음 html5버전부터 새로 나온 태그로 많이 사용되고 단일태그는 잘 사용되지않음 -->
+                <button disabled>다음</button>
+                <!-- button태그는 신버전 -->
+                <!-- disabled속성은 버튼 비활성화 
+                 주로 마지막으로 검증할때 사용하는 속성 지금은 아직 안배움-->
+            </li>
+            <li>
+                <lable for="u_book">선택한 책:</lable>
+                <input type="text" id="u_book" value="html책" readonly>
+                <!-- readonly속성은 사용자가 개발자가 넣은 value 값을 수정할수없음 -->
+            </li>
+            <li>배송메시지:
+                <textarea name="msg" id="u_msg" cols="100" rows="5"></textarea>
+            </li>
+            <!-- textarea긴 문장을 입력할때 사용하는 텍스트 입력란 
+             cols는 입력 글자수/ row는 행을 의미하므로 높이 지정-->
+            <li>
+                <select name="u_name" multiple>
+                    <option>---점심메뉴를 선택하세요---</option>
+                    <!-- 첫번째 옵션은 플레이더홀더 역할을 해서 값이 없어도 되는데 두번째 옵션부터는 밸류값을 입력해야함-->
+                    <option value="lunch1">순대국</option>
+                    <option value="lunch2">샐러드</option>
+                    <option value="lunch3">편의점음식</option>
+                    <!-- multiple속성은 다중선택 가능 그러나 ctl키 누르고 선택해야함 -->
+                     <input type="radio" name="" id="">
+                </select>
+            </li>
+        </ul>
+
+        <input type="submit">
+        <!-- submit 제출버튼 -->
+    </form>
+</body>
+
+</html>

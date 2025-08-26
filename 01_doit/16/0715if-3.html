@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>조건문</title>
+</head>
+
+<body>
+  <script>
+    // 조건 연산자를 사용해 사용자가 입력한 숫자가 3의 배수인지 판별하기 
+    let userNum = parseInt(prompt('숫자를 입력하세요'));
+    if (userNum !== null) {
+      // 3항 연산자(간단한 if문(조건문)일때 사용 )
+      //  조건 ? true일때 실행 : false 실행  
+      userNum % 3 === 0 ? alert('합격') : alert('불합격')
+    }  </script>
+</body>
+
+</html>

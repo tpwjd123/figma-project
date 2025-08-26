@@ -1,0 +1,93 @@
+@charset 'utf-8';
+
+/* common 자주쓰는 선택자이름 */
+.cf::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.fl {
+    float: left;
+}
+
+/* 레이아웃 */
+#wrap {
+    width: 700px;
+    height: 550px;
+    margin: 0 auto;
+    color: white;
+    background-color: lime;
+}
+
+header {
+    width: 700px;
+    height: 100px;
+    background-color: rgb(255, 147, 45);}
+
+main {
+    width: 700px;
+    height: 400px;
+    background-color: rgb(20, 247, 88);
+}
+
+footer {
+    width: 700px;
+    height: 50px;
+    background-color: rgb(255, 147, 45);
+}
+
+nav {
+    width: 100px;
+    height: 400px;
+    background-color: rgb(65, 190, 16);
+}
+
+section {
+    width: 500px;
+    height: 400px;
+    background-color: rgb(135, 23, 179);
+}
+
+aside {
+    width: 100px;
+    height: 400px;
+    background-color: rgb(54, 154, 172);
+}
+.box:nth-of-type(1){
+    width: 100px;
+    height:100px ;
+    background-color: gray;
+}
+.box:nth-of-type(2){
+    width: 100px;
+    height:100px ;
+    background-color: rgb(15, 68, 146);
+}.box:nth-of-type(3){
+    width: 100px;
+    height:100px ;
+    background-color: rgb(44, 165, 13);
+}.box:nth-of-type(4){
+    width: 100px;
+    height:100px ;
+    background-color: rgb(231, 195, 34);
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: antiquewhite
+}
+.box2{
+    width: 100px;
+    height: 200px;
+    background-color: brown;
+}
+.box3{
+    width: 500px;
+    height: 200px;
+    background-color: rgb(92, 231, 27);
+    border: solid black;
+}
+.bc1{
+    border:  solid rgb(236, 75, 1);
+}

@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Animation</title>
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #fa0;
+      /* Do it! 2초 동안 애니메이션 실행하기 */
+      animation-name: slideright;
+      animation-duration: 2s;
+      animation-iteration-count:infinite; 
+      animation-direction: alternate;
+      animation-fill-mode: ;
+      animation-timing-function: ease-in-out;
+    }
+
+      /* Do it! @keyframes로 애니메이션 정의하기 */
+    @keyframes slideright{
+      from{transform: translate(0);}
+      to{transform: translate(500px);}}
+    
+  </style>
+</head>
+
+<body>
+  <div class="box"> </div>
+</body>
+
+</html>

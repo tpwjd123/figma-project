@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-y: scroll;
+}
+
+body {
+    font-family: 'Spoqa Han Sans Neo', 'sans-serif';
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+.inner {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ======================================= */
+/* header */
+/* ======================================= */
+header {
+    width: 100%;
+}
+
+nav {
+    width: 100%;
+    height: 94px;
+    background: #fff;
+    position: relative;
+
+}
+
+.gnb {
+    width: 100%;
+    height: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    /* background-color: aqua; */
+}
+
+.gnb>li {
+    /* 하위a태그를 블럭레벨로 사용하기 위함 */
+    /* flex, grid의 아이템박스가 되면 블럭레벨로 표시됨( 그리고 z-index사용가능함) */
+    display: flex;
+    flex: 1 1 20%;
+    /* flex-shrink: 1;
+    flex-grow: 1;
+    flex-basis: 10%; */
+
+}
+
+.gnb li>a {
+    padding: 0 4rem;
+    width: 100%;
+    line-height: 94px;
+    text-align: center;
+    font-size: max(1.2vw, 16px);
+}
+
+/* 레이아웃 */
+.gnb,
+.dep2 {
+    display: flex;
+}
+
+.w100 {
+    position: absolute;
+    /* background: #b0ec0a1c; */
+    left: 0;
+    right: 0;
+    top: 94px;
+    box-shadow: 0 2px 2px rgba(107, 104, 104, 0.267);
+    overflow: hidden;
+    height: 0;
+    padding: 0 0;
+    transition: all .5s;
+    z-index: 2;
+}
+
+.w100::after {
+    content: '';
+    position: absolute;
+    height: 100%;
+    background-color: skyblue;
+    right: 50%;
+    top: 0;
+    left: 0;
+    margin-right: 440px;
+}
+
+.dep2 {
+    position: relative;
+    z-index: 555;
+}
+
+.dep1:hover .w100 {
+    height: auto;
+    padding: 20px 0;
+}
+
+/* ======================================= */
+/* main */
+/* ======================================= */
+
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+.main_banner {
+    width: 100vw;
+    height: 100vh;
+    background: url(https://img.freepik.com/free-vector/cat-mascot-drawn-style-illustration-isolated_24911-114474.jpg?uid=R201927343&ga=GA1.1.1526287176.1748332115&semt=ais_hybrid&w=740) no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.main_banner::after {
+    position: absolute;
+    content: "";
+    background: url(../image/orangecurlyshape.png) no-repeat;
+    left: 10%;
+    top: 50%;
+    width: 300px;
+    height: 300px;
+    background-size: contain;
+    mix-blend-mode: multiply;
+    animation: hue2 2s 3s ease infinite alternate;
+}
+
+.main_banner::before {
+    position: absolute;
+    content: "";
+    background: url(../image/yellowflowershape.png) no-repeat;
+    right: 10%;
+    top: 0;
+    width: 200px;
+    height: 200px;
+    background-size: contain;
+    mix-blend-mode: multiply;
+    animation: hue 3s ease infinite alternate;
+}
+
+@keyframes hue {
+    0% {
+        filter: hue-rotate(40deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        filter: hue-rotate(180deg);
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes hue2 {
+    0% {
+        filter: hue-rotate(40deg);
+        transform: rotate(0deg);
+        width: 0;
+        height: 0;
+    }
+
+    100% {
+        filter: hue-rotate(180deg);
+        transform: rotate(360deg);
+    }
+}
+
+.obj1 {
+    position: absolute;
+    content: '';
+    background: url(../image/smalltube.png);
+    left: 20%;
+    top: 20%;
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    background-color: ivory;
+    animation: hue 5s;
+}
+
+.obj1::before {
+    position: absolute;
+    content: '';
+    width: 200px;
+    height: 400px;
+    border-radius: 100px;
+    background: ivory;
+    left: 20%;
+    top: 20%;
+    transform: rotate(90deg);
+    transform-origin: 10px 10px;
+}
+
+/* grid 사용법 */
+.banner1 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(30%, 1fr));
+    grid-template-rows: 300px;
+    gap: 10px;
+}
+
+.banner1 li {
+    background-color: #ffffff5e;
+    z-index: 5555;
+    font-size: 4em;
+    /* 부모가 grid일때 수직중앙정렬 */
+    place-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.banner1 li::after {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 0%;
+    background-image: linear-gradient(45deg,#ff446c,#6eff69);
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    transition: all .5s;
+    mix-blend-mode: overlay;
+}
+
+.banner1 li:hover::after{
+    height: 100%;
+    filter: blur(10px);
+}
+
+/* 또 다른 수직중앙정렬 방법 */
+/* .banner1 {
+    line-height: 300px;
+} */
+
+/* .banner1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 300px;
+    margin-top: 300px;
+    gap: 10px;
+}
+
+.banner1 li {
+    부모가 flex, grid면 z-index 사용가능
+    z-index: 5555;
+    background: white;
+    font-size: 4em;
+    아이콘이 글자취급돼서 크기조정은 폰트사이즈로
+    text-align: center;
+    line-height: 300px;
+    수직정렬: 박스의 높이가 300px이므로
+    position: relative;
+}
+
+.banner1 li::after {
+    content: '';
+    width: 100%;
+    height: 2px;  가로
+    width: 5px;
+    height: 0%;
+    background-image: linear-gradient(45deg, red, yellow);
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    transition: all .5s;
+    가로방향으로 그라데이션 모션하려면 all자리에 width
+    mix-blend-mode: difference;
+}
+
+.banner1 li:hover::after {
+    width: 5px;
+    height: 100%;
+
+} */

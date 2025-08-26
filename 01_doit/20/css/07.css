@@ -1,0 +1,9 @@
+.wrap{
+
+}
+.box{
+    transition: all 3s;
+}
+.box:hover{
+    box
+}

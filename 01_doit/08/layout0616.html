@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+}
+.wrap{
+    width: 500px;
+    margin: auto;
+}
+.wrap::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+/* header::after{
+    content: "";
+    display: block;
+    clear: both;
+} */
+header{
+    background-color: red;
+}
+main{
+    background-color: yellow;
+}
+footer{
+    background-color: aqua;
+}
+.logo{
+    background-color: rgb(170, 170, 61);
+    float: left;
+}
+.a{
+    float: right;
+    background-color: yellow;
+}
+li{
+    list-style: none;
+}
+section{
+    background-color: palevioletred;
+    float: left;
+    padding: 0 90px;
+}
+nav{
+    float: left;
+    background-color: aquamarine;
+}
+aside{
+    float: left;
+    padding: 0 10px;
+    background-color: mediumspringgreen;
+}
+/* main::after{
+    display: block;
+    content: "";
+    clear: both;
+} */
+    </style>
+</head>
+
+<body>
+        <div class="wrap">
+            <header>
+                <h1 class="logo">Logo</h1>
+                    <div class="a">
+                        <ul>
+                            <li><a href="#">test1</a></li>
+                            <li><a href="#">test2</a></li>
+                            <li><a href="#">test3</a></li>
+                            <li><a href="#">test4</a></li>
+                        </ul>
+                </div>
+            </header>
+            <main>
+                <nav>
+                    <a href="#">m1</a>
+                    <a href="#">m2</a>
+                    <a href="#">m3</a>
+                </nav>
+                <section>section
+                </section>
+                <aside>
+                    aside
+                </aside>
+            </main>
+            <footer>footer
+            </footer>
+        </div>
+</body>
+
+</html>

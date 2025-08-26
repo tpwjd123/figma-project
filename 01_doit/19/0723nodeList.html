@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Web Programming</title>
+	<link rel="stylesheet" href="css/nodelist.css">
+</head>
+
+<body>
+	<h1>Web Programming</h1>
+	<ul>
+		<li>HTML</li>
+		<li>CSS</li>
+		<li>Javascript</li>
+	</ul>
+	<script>
+		// 자바스크립트에서 추가한 요소(동적요소, dynamic Element)
+		// 1. 빈요소를 생성- createElement()
+		// 2. 1에 넣을 콘텐츠 생성 - createText()
+		// 3. 2를 1에 추가 - appendChild()
+		// 4. 3을 추가할 상위요소를 선택하고 추가-appendChild()
+		const newLi = document.createElement("li");
+		const textCon = document.createTextNode("Typescript");
+		newLi.appendChild(textCon);
+		document.querySelector('ul').appendChild(newLi);
+
+
+		const newImg = document.createElement('img');
+		newImg.src = `images/books.png`;
+		document.body.appendChild(newImg);
+		newImg.onclick = function () {
+			this.src = `images/coffee-gray.jpg`
+		}
+
+	</script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+@charset 'utf-8';
+.fl{
+    float: left;
+}
+.cf::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+header{
+    background-color: red;
+}
+main{
+    background-color: blue;
+}
+footer{
+    background-color: green;
+}
+nav{
+    background-color: rgb(54, 253, 14);
+}
+section{
+    background-color: rgb(224, 2, 253);
+}
+aside{
+    background-color: beige;
+}
+.wrap{
+    width: 500px;
+    margin: 0 auto;
+    background-color: rgba(211, 49, 49, 0.274);
+}

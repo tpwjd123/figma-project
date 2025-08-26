@@ -1,0 +1,51 @@
+@charset 'utf-8';
+
+body {
+    background-color: var(--gn10, #fff);
+}
+
+.wrap {
+    width: 900px;
+    height: 900px;
+    background: var(--gn20, #fff);
+    margin: 0 auto;
+    --per100: 100%;
+}
+
+header {
+    width: 100%;
+    min-height: 100px;
+    background: var(--gn30);
+
+}
+
+nav {
+    width: 100%;
+    min-height: 100px;
+    background: var(--gn40);
+}
+
+section {
+    width: 100%;
+    display: flex;
+    min-height: 600px;
+    background-color: var(--gn50, #fff);
+}
+
+section .side {
+    width: 20%;
+    height: inherit;
+    background-color: var(--gn40);
+}
+
+section .contents {
+    width: 80%;
+    height: inherit;
+    background-color: var(--gn30);
+
+}
+
+footer {
+    width: 100%;
+    min-height: 100px;
+}

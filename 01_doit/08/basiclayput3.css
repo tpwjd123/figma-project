@@ -1,0 +1,33 @@
+@charset 'utf-8';
+
+.c-g {
+    background-color: gray;
+    color: white;
+    text-align: center;
+}
+
+.wrap {
+    width: 500px;
+    margin: 0 auto;
+}
+
+.f {
+    float: left;
+}
+
+.c-b {
+    background-color: rgb(78, 78, 78);
+    color: white;
+}
+section{
+    background-color: white;
+    color: black;
+}
+.m{
+    background-color: lightgray;
+}
+.m::after {
+    content: "";
+    display: block;
+    clear: both;
+}

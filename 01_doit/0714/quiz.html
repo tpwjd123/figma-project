@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 성별저장 변수
+        let gender = prompt('성별을 입력하세요', '여성');
+        // 나이저장 변수
+        let age = prompt('나이를 입력하세요', '23');
+        console.log(gender, age);
+
+        /* 20대: 20~29 */
+        let min = age > 19;
+        let max = age < 30;
+        let check = age >= 20 && age < 30;
+        let check2 = gender === '여성';
+        let result = check && check2;
+        console.log(check);
+        document.write(`<h1>${result}</h1>`);
+        /* 단축속성 */
+        let output = age > 19 && age < 30 && gender === '여성';
+        document.write(`<h1>${output}</h1>`);
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+@charset 'utf-8';
+
+ul.gallery li{
+    float: left;
+    width: 20%;
+    width: calc(23% - 80px);
+text-align: center;
+margin: 0 10px;
+}
+
+.gallery li h3{
+    background-color: pink; 
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+li p{
+    margin-top: 25px;
+    text-align: justify;
+}
+
+.gallery li+li h3{
+    background-color: lightblue;
+}
+.gallery li+li+li h3{
+    background-color: rgb(243, 169, 146);
+}
+.gallery li+li+li+li h3{
+    background-color: rgb(152, 165, 122);
+}

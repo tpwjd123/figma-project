@@ -1,0 +1,35 @@
+.box {
+    width: 50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.box>img {
+    transform: translateX(50px) translateY(-100%);
+    transition: 0.5s all;
+    transform: rotate(300deg);
+    /* 새로운 적용 */
+    transform: skew(10deg, 50deg);
+    transform: skewX(10deg) skewY(50deg);
+    transform: scale(1.5);    /* 배수 */
+}
+
+h1 {
+    & {
+        background-color: skyblue;
+        font-size: large;
+        padding: 10px;
+        width: 200px;
+        z-index: 10;
+    }
+
+    &:hover+.box>img {
+        transform: translateY(0) translateX(50pX);
+        transform: rotateX(720deg) rotateY(720deg);
+        transform: skew(-50deg, -150deg);
+        transform: scale(3, 3);
+        transform-origin: 0px 0px; 
+        /* background:none 의미와 같음*/
+    }
+}

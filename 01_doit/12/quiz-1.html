@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>연습문제</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      width: 600px;
+      height: 500px;
+    }
+
+    .container>div {
+      border: 1px solid #222;
+      text-align: center;
+    }
+  </style>
+  <style>
+    /* .container {
+      display: grid;
+      grid-template-rows: repeat(3, 100px);
+      grid-template-columns: repeat(3, 100px);
+    }
+    div {
+      margin: 3px;
+    } */
+    .container{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3,1fr);
+      gap: 10px;
+    }
+    /* 짝수번째 */
+    /* 자식을 안써주면 갭까지 칠해지므로 자식인 div를 써줘야함 */
+    .container>div:nth-child(even){
+      background-color: skyblue;
+    }
+    /* 홀수번째 */
+    .container>div:nth-child(odd){
+      background-color: blue;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="item1">1</div>
+    <div class="item2">2</div>
+    <div class="item3">3</div>
+    <div class="item4">4</div>
+    <div class="item5">5</div>
+    <div class="item6">6</div>
+    <div class="item7">7</div>
+    <div class="item8">8</div>
+    <div class="item9">9</div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
+    <title>Document</title>
+    <style>
+        section {
+            width: 100%;
+            height: 600px;
+            background-color: rgb(218, 248, 215);
+
+        }
+
+        .inner {
+            width: 900px;
+            height: 400px;
+            background-color: rgba(247, 247, 188, 0.788);
+            margin: 0 auto;
+        }
+
+        .menu {
+            width: 100%;
+            height: 100px;
+            background-color: rgb(243, 216, 221);
+            overflow: hidden;
+        }
+
+        .link {
+            width: 20%;
+            height: 500px;
+            background-color: rgb(0, 0, 0);
+            position: relative;
+            top: 100px;
+            z-index: 555;
+        }
+
+        .menu:hover {
+            overflow: visible;
+        }
+
+        .menu:hover .w100 {
+            height: 500px;
+            position: relative;
+        }
+
+        /* .w100 {
+            width: 100vw;
+            position: absolute;
+            left: 0;
+            height: 0;
+            background-color: rgba(63, 63, 63, 0.568);
+            z-index: 0;
+            top: 100px;
+            transition: height .5s;
+
+        } */
+        .menu::before {
+            content: '';
+            width: 100vw;
+            height: 0;
+            position: relative;
+            position: absolute;
+            background-color: rgba(63, 63, 63, 0.568);
+            z-index: 0;
+            top: 100px;
+            transition: height .5s;
+        }
+
+        a {
+            color: rgb(255, 255, 255);
+        }
+    </style>
+    <style>
+        .popup{
+            position: fixed;
+            width: 400px;
+            height: 200px;
+            background-color: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-sizing: border-box;
+            font-size: 20px;
+            z-index: 999;
+            left: 50%;
+            transform: translate(-50%);
+            top: 150px;
+            letter-spacing: 1.75px;
+        }
+        button{
+            display: block;
+            padding: 8px 16px;
+            border-radius: 8px;
+            position: absolute;
+            right: 20px;
+            top: 130px;
+            box-shadow: 5px 5px 16px rgba(0, 0, 0, 0.178);
+            line-height: 1.75;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="popup">
+        해당 사이트는 학습용으로 제작되었으며 대한민국 구석구석과 무관합니다. <br>
+        구직용 포트폴리오로 상업적 목적이 없음을 알립니다.
+        <button>닫기</button>
+    </div>
+    <div class="wrap">
+        <header></header>
+        <main>
+            <section>
+                <div class="inner">
+                    <div class="menu">
+                        <!-- <div class="w100"></div> -->
+                        <div class="link">
+                            <a href="#">abc</a>
+                            <a href="#">abc</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer></footer>
+    </div>
+    <script src="script/js.js"></script>
+</body>
+
+</html>

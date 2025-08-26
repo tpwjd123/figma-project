@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display1 0604</title>
+    <style>
+        li {
+            list-style: none;
+            /* display: inline-block; */
+            width: 100px;
+            background-color: darkred;
+            text-align: center;
+            border: 2px dashed #99ff00;
+            padding: 10px;
+        }
+
+        /* 인라인속성의태그는 크기적용이 안됨  */
+        /* disply속성값을 block으로 바꿔주면 적용됨(CSS용으로만 적용됨 =블럭태그처럼 임시적용) */
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        /* block요소는 브라우저 너비를 차지함 */
+        .block {
+            border: 1px solid;
+            margin: 50px;
+        }
+
+        /* inline요소는 컨텐츠(글자)의 너비만을 차지함 */
+        .inline {
+            border: 1px solid;
+            margin: 50px;
+        }
+
+        /* 같은 마진 값을 줘도 블럭은 4면이 적용.인라인은 컨텐츠(글자)너비만 차지하기때문에 양옆만 적용되고 높이는 적용이안됨 즉, 글자랑 똑같이 취급돼서 너비를 가질수없고 주는 의미가 없음 */
+    </style>
+</head>
+
+<body>
+    <!-- 줄바꿈O -->
+    <div class="block">block</div>
+    <div class="block">block</div>
+    <div class="block">block</div>
+    <!-- 줄바꿈X -->
+    <span class="inline">inline</span>
+    <span class="inline">inline</span>
+    <span class="inline">inline</span>
+    <span class="inline">inline</span>
+    <span class="inline">inline</span>
+    <ul class="gnb">
+        <li><a href="#">Company</a></li>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Community</a></li>
+    </ul>
+</body>
+
+</html>

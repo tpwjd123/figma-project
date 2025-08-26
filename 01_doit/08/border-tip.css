@@ -1,0 +1,50 @@
+.box {
+    width: 5px;
+    height: 5px;
+    background-color: transparent;
+    border-top: 5px solid yellow;
+    border-right: 5px solid red;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+}
+
+.box {
+    width: 0;
+    height: 0;
+
+}
+
+.border_tip {
+    width: 400px;
+    font-size: 12px;
+    font-family: "맑은 고딕", Arial, sans-serif;
+    text-align: justify;
+    background-color: skyblue;
+    position: relative;
+    left: 50%;
+    margin-left: -200px;
+    padding: 8px;
+    top: 100px;
+}
+
+.border_tip::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    margin-left: -10px;
+    border-bottom: 10px solid skyblue;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+}
+
+.border_tip::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    margin-left: -10px;
+    border-top: 10px solid skyblue;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+}

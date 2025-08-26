@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8">
+	<title>박스모델 0605</title>
+	<style>
+		button {
+			font-size: 2em;
+			background: #fff;
+			padding: 15px 30px;
+			margin: 15px;
+			border: 1px solid #222;
+			/* Do it! 박스 모델에 그림자 추가하기 */
+			box-shadow: 1px 1px 1px #010;
+			box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+		}
+
+		.box {
+			display: flex;
+			width: 179px;
+			height: 101px;
+			padding: 5px 0px;
+			justify-content: center;
+			align-items: center;
+			background: #FFF;
+			box-shadow: 3px 8px 10px 0px rgba(0, 0, 0, 0.50);
+		}
+	</style>
+</head>
+
+<body>
+	<button>Do it!</button>
+	<div class="box">어금지</div>
+</body>
+
+</html>

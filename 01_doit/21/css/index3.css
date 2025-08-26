@@ -1,0 +1,55 @@
+@charset 'utf-8';
+
+body {
+    background: var(--gn10);
+}
+
+.wrap {
+    width: min(1000px, 100%);
+    /* 주어진 두개의 인수 중 작은 쪽을 적용, 최대값 지정 */
+    /* 브라우저 너비가 1240px일때 .wrap의 너비는 1000px */
+    /* 브라우저의 너비가 900px일대 .wrap의 너비는 900px */
+    margin: 0 auto;
+    background: var(--gn60);
+    min-height: 900px;
+}
+
+.df {
+    display: flex;
+}
+
+/* 반응형 */
+.side:nth-child(1) {
+    /* flex의 grow(늘릴때1배) shrink(줄일때1배) basis(기본값)의 축약속성 */
+    flex: 1 1 20%;
+    height: 900px;
+    background: var(--gn40);
+}
+
+.side:nth-child(2) {
+    /* flex의 grow(늘릴때2배) shrink(줄일때2배) basis(기본값)의 축약속성 */
+    flex: 2 2 280%;
+    height: 900px;
+    background: var(--gn30);
+    flex-direction: column;
+}
+
+header {
+    background-color: var(--gn20);
+    width: 100%;
+    height: 300px;
+}
+
+.contents {
+    background: var(--gn30);
+    width: 100%;
+    height: 300px;
+
+}
+
+footer {
+    background: var(--gn60);
+    width: 100%;
+    height: 300px;
+
+}

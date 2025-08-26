@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmet 기호 정리</title>
+</head>
+<body>
+    <h1>Emmet 기호 정리</h1>
+
+    <section>
+        <h2>주요 기호</h2>
+        <ul>
+            <li><code>&gt;</code> : 자식 요소 (예: <code>div&gt;p</code> → div 안에 p)</li>
+            <li><code>+</code> : 형제 요소 (예: <code>div+p</code> → div와 p가 형제)</li>
+            <li><code>^</code> : 상위 요소로 이동 (예: <code>div&gt;p^span</code> → div 안에 p, p의 형제로 span)</li>
+            <li><code>*</code> : 반복 (예: <code>li*3</code> → li 요소 3개)</li>
+            <li><code>()</code> : 그룹화 (예: <code>(header&gt;nav)+footer</code> → 그룹화된 구조)</li>
+            <li><code>{}</code> : 텍스트 추가 (예: <code>p{Hello}</code> → p 요소 안에 "Hello")</li>
+            <li><code>[]</code> : 속성 추가 (예: <code>input[type="text"]</code> → input 요소에 type 속성 추가)</li>
+            <li><code>$</code> : 넘버링 (예: <code>li.item$*3</code> → li.item1, li.item2, li.item3)</li>
+        </ul>
+    </section>
+</body>
+</html>

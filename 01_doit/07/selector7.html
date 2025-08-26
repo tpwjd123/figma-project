@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상요소선택자(pseudo)</title>
+    <style>
+        /* :: ->css3버전 */
+        p::first-letter {
+            font-size: 150%;
+        }
+
+        /* : ->css2버전 */
+        p:first-child {
+            color: blue;
+        }
+
+        p:last-child {
+            color: red;
+        }
+
+        p:nth-child(3) {
+            color: lightblue;
+        }
+        /* p요소의 앞에 추가되는 css 컨텐츠  -> 검색엔진에서 인식 못함. 디자인용*/
+        p:before{
+            content:'💛';
+        }
+        /* p요소의 마지막에 추가되는 css콘텐츠 */
+        /* 처음엔 비어두고 마우스 올릴때 콘텐츠 나타나게 하려면 아래처럼 */
+        p::after{
+            content: '';
+        }
+        p:hover:after{
+            content: '🍟🍟🍟';
+        }
+        .box::after{
+            content: '';
+            background: url(https://img.fortawesome.com/1ce05b4b/v7-icon-grids.png);
+            background-size: 100%;
+            position: absolute;
+            width: 300px;
+            height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <p>menu1</p>
+        <p>menu2</p>
+        <p>menu3</p>
+        <p>menu4</p>
+    </div>
+</body>
+
+</html>

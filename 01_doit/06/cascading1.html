@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS의 우선순위 - 중요도 5월28일</title>
+    <link rel="stylesheet" href="cascading1.css">
+    <link rel="stylesheet" href="cascadiong2.css">
+    <link rel="stylesheet" href="cascading3.css">
+    <style>
+        @import url(cascading4.css);
+        h1{
+            font-weight: normal;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="font-weight: bold;">Title</h1>
+    <h2>이건 내꺼</h2>
+</body>
+
+</html>

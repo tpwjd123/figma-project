@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상선택자</title>
+    <style>
+        /* a와 table의 td는 스타일 상속을 받지않는다 */
+        li {
+            list-style: none;
+        }
+
+        a {
+            color: dodgerblue;
+        }
+
+        /* :link 한번도 방문하지않은 링크 */
+        a:link {
+            color: yellow;
+            background-color: black;
+        }
+
+        /* 방문했던 링크 */
+        a:visited {
+            color: green;
+            background-color: pink;
+        }
+
+        /* 마우스 올려놨을때 */
+        a:hover {
+            color: purple;
+            background-color: yellow;
+        }
+
+        /* 클릭했을때 */
+        a:active {
+            font-size: 3em;
+        }
+        /* 클릭했을때 스타일적용 */
+        input:focus{
+            background-color: green;
+            border: 5px solid blue;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li><a href="http://naver.com">menu1</a></li>
+        <li><a href="a">menu2</a></li>
+        <li><a href="b">menu3</a></li>
+        <li><a href="d">menu4</a></li>
+        <!-- tab키 눌렀을때 음수는 건너뜀 -->
+        <li><a href="c" tabindex="-1">menu5</a></li>
+    </ul>
+    <hr>
+    <!-- tab키 눌렀을때 읽어주는 곳 추가 -->
+    <h2 tabindex="0">동적 가상선택자</h2>
+    <h3>로그인</h3>
+     <form action="#" method="post">
+         <fieldset>
+             <legend>회원로그인</legend>
+             <!-- tab키 눌렀을때 제일 먼저 커서 들어오는곳 -->
+                <label>아이디: <input type="text" tabindex="1"></label> <br>
+                <label>비밀번호: <input type="password"></label>
+                <br>
+                <button>로그인</button>
+         </fieldset>
+     </form>
+
+</body>
+
+</html>

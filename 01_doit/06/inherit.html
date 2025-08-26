@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0528Inherit</title>
+    <style>
+        /* serif(장식있는 글꼴/명조계열) sans-serif(장식없는 글꼴/고딕계열)
+        특정 글씨체를 지정하는 것이 아닌 글씨체의 유형을 지정해줌(세리프체중 아무거나, 산세리프체중 아무거나 즉, 비슷한 대체글꼴을 찾아줌) 
+        안쓸경우-> 브라우저는 앞에 지정한 글꼴이 없을 때 사용할 대체 글꼴을 찾지 못해서 사용자 컴퓨터의 기본 글꼴(브라우저 기본값)로 표시 */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            border: 3px solid;
+            color: aquamarine;
+        }
+        /* border에 색상지정안하면 글자색따라감 */
+        /* 부모-자식 스타일상속은 대부분 글자관련에만 적용이 된다.*/
+        span {
+            color: blue;
+            color: inherit; 
+            border: inherit; 
+        }
+        /* inherit 부모 요소의 속성 스타일을 상속받겠다 */
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            color: red;
+            border: 1px solid;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>title</h1>
+    <!-- p.box -->
+    <p class="box">
+        <span>Lorem ipsum</span>, dolor sit amet <span>consectetur adipisicing</span> elit. Nam, sunt ex, deleniti
+        maiores officia hic voluptatum <span>tenetur quisquam</span> neque accusamus reiciendis sint odit <span>ipsum
+            optio</span> cumque tempore corrupti quidem commodi.
+    </p>
+</body>
+
+</html>

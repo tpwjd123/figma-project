@@ -1,0 +1,22 @@
+body{
+    padding: 10px;
+}
+/* 배경은 반드시 요소의 높이와 가로가 있어야 채워짐 */
+.wrap{
+ background: linear-gradient(180deg, #CA0A47 0%, #23D400 53.37%, #F2FE4C 95.19%);
+ width: 200px;
+ height: 200px;
+ transition: background-image 1s ease;
+ animation: gradient 2s ease-in-out infinite;
+}
+@keyframes gradient{
+    100%{
+        background: conic-gradient(from 180deg at 50% 50%, #CA0A47 113.07467937469482deg, #23D400 256.0512685775757deg, #F2FE4C 342.69230604171753deg);
+    }
+    /* .wrap:hover{
+        background: conic-gradient(from 180deg at 50% 50%, #CA0A47 113.07467937469482deg, #23D400 256.0512685775757deg, #F2FE4C 342.69230604171753deg);
+        transition: all 1s;
+    } */
+}
+/* 값이 글자일경우 transition이 안됨
+이럴 경우에는 animation으로 해야함 */

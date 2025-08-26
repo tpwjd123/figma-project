@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0708 가변미디어</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .wrap {
+            width: 100%;
+        }
+
+        .frame {
+            position: relative;
+            height: 0;
+            overflow: hidden;
+            /* 영상의 국제 tv 해상도 비율 16:9(9/16 = 0.5625 = 56.25%) */
+            padding-bottom: 56.25%;
+            /* width: 50%; */
+        }
+
+        .frame video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+        }
+    </style>
+    <style>
+        section{
+            height: 100vh;
+            background: url(https://placedog.net/500) no-repeat ;
+            background-size: cover;
+            /* 일부만 움직이게하는 기법 */
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="frame"><video src="images/main_video.mp4" controls autoplay muted></video></div>
+        <section>
+            <h2>h2</h2>
+        </section>
+    </div>
+</body>
+
+</html>

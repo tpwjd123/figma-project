@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vertical-align(세로정렬) 0604</title>
+    <style>
+        /* 페이지 늘리고 줄일때 크기 변형되면-> 반응형 */
+        p {
+            border: 1px solid;
+        }
+
+        /* 그림은 중앙정렬, 글자만 계속 움직임 */
+        .valign img {
+            vertical-align: middle;
+            vertical-align: top;
+            vertical-align: text-bottom;
+        }
+    </style>
+</head>
+
+<body>
+    <p>
+        나는 자유다
+        <img src="images/top.jpg" width="150" alt="자유">
+    </p>
+    <p class="valign">
+        나는 자유다
+        <img src="images/top.jpg" width="150" alt="자유">
+    </p>
+</body>
+
+</html>

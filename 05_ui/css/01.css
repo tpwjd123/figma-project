@@ -1,0 +1,127 @@
+@charset "utf-8";
+@import url(https://qwerewqwerew.github.io/source/style/reset.css);
+
+/* html{
+    font-size: 62.5% !important;
+} */
+
+/* 화면크기가 992px 이상일때 아랫값이 적용됨 */
+body {
+    font-size: 1.6rem;
+}
+
+header {
+    position: fixed;
+    left: 0;
+    right: 0;
+    background-color: #2c8eec;
+    padding: 3rem 5rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    font-size: 1.8rem;
+}
+
+nav a.logo {
+    color: #000;
+    font-weight: 800;
+}
+
+nav ul a {
+    color: #fff;
+    font-weight: 600;
+}
+
+section#home {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+.ham_menu {
+    display: none;
+}
+
+.nav_bar {
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul.active{
+    left: 0;
+}
+
+
+/* 768 ~ 991까지 */
+@media screen and (max-width: 991px) {
+
+    /* max-width:991px */
+    html {
+        font-size: 56.25%;
+    }
+
+    header {
+        padding: 2.2rem 5rem;
+    }
+}
+
+/* 576에서 ~ 767까지 */
+@media screen and (max-width: 767px) {
+    html {
+        font-size: 50%;
+    }
+
+    .ham_menu {
+        display: block;
+        color: white;
+
+    }
+
+    .logo,
+    .ham_menu {
+        font-size: 3.2rem;
+    }
+
+    nav ul {
+        background-color: black;
+        position: fixed;
+        width: 100vw;
+        height: calc(100vh - 80px);   /* 세로스크롤 없애기 */
+        top: 80px;
+        left: -100vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        transition: 1s;
+    }
+
+    /* max-width: 767px */
+}
+
+/* 0-575까지 */
+@media screen and (max-width:575px) {
+    html{
+        font-size: 46.87%;
+    }
+    body,
+    a{
+        font-size: 2rem;
+    }
+    nav ul{
+        top:75px;
+        height: calc(100vh - 75px);
+    }
+}
+
+/* max-width:575px */
